@@ -1,0 +1,4 @@
+domain,checked_utc,key_type,curve_or_bits,expires_utc,audit_status
+example.com,2026-12-21T09:12:57Z,EC,secp256r1,2027-02-22,FLAG_CLASSICAL_ECC_P256
+cloudflare.com,2026-12-21T09:12:58Z,EC,secp256r1,2027-02-01,FLAG_CLASSICAL_ECC_P256
+github.com,2026-12-21T09:12:59Z,EC,secp256r1,2027-01-27,FLAG_CLASSICAL_ECC_P256
